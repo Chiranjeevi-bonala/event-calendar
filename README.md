@@ -1,16 +1,46 @@
-# React + Vite
+# 📅 Interactive Event Calendar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive event calendar application built with React and Tailwind CSS. Features month navigation, event display with conflict detection, and a clean, intuitive user interface.
 
-Currently, two official plugins are available:
+![Calendar Preview](https://img.shields.io/badge/React-18-blue) ![Tailwind](https://img.shields.io/badge/TailwindCSS-3-38bdf8) ![Vite](https://img.shields.io/badge/Vite-5-646cff)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌐 Links
 
-## React Compiler
+- 🔗 **Live Demo**: [Coming Soon - Will be deployed]
+- 📂 **GitHub Repository**: [https://github.com/Chiranjeevi-bonala/event-calendar](https://github.com/Chiranjeevi-bonala/event-calendar)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+### Core Functionality
+- 📅 **Monthly Calendar View** - Clean grid layout displaying current month
+- 🎯 **Current Date Highlighting** - Today's date prominently marked with gradient badge
+- ⬅️➡️ **Month Navigation** - Previous/Next month buttons + "Today" quick navigation
+- 📌 **Event Display** - Color-coded events on corresponding dates
+- ⚠️ **Conflict Detection** - Automatic detection and warning for overlapping events
+- 🔍 **Event Details** - Click any date to view full event information
+- 📱 **Fully Responsive** - Works seamlessly on desktop, tablet, and mobile
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### User Experience
+- 🎨 Modern gradient UI with smooth animations
+- ✨ Hover effects and transitions
+- 🎭 Color-coded event categories
+- 📊 Event count indicators ("+X more")
+- 🔔 Visual conflict warnings with detailed explanations
+
+## 🛠️ Tech Stack
+
+- **React 18** - UI library with hooks
+- **Vite** - Fast build tool and dev server
+- **Tailwind CSS v3** - Utility-first CSS framework
+- **Lucide React** - Beautiful icon library
+- **JavaScript (ES6+)** - Modern JavaScript features
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 16+ and npm installed
+- Git installed
+
+### Installation
+```bash
